@@ -1,98 +1,103 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 
 <head>
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lagoona — сеть премиальных отелей: спецпредложения, услуги, преимущества размещения и бронирование номеров.">
+  <title>Lagoona — сеть отелей премиум-класса</title>
   <link rel="stylesheet" href="css/normalize.css">
   <link rel="stylesheet" href="css/style.css">
-  <title>Lagoona</title>
 </head>
 
 <body>
   <header class="header">
-    <div class="container header-container">
-      <div class="header_top-block">
-        <a href="#" class="header-logo">
-          <img src="img/logo.svg" class="header-logo-img" alt="logo">
+    <div class="container header__container">
+      <div class="header__top">
+        <a href="#" class="header__logo">
+          <img src="img/logo.svg" class="header__logo-img" width="261" height="54" alt="Lagoona">
         </a>
-        <a href="tel:+7 495 322 54 48" class="headr-contacts">
-          +7 495 322 54 48
+        <a href="tel:+74953225448" class="header__phone">
+          +7 495 322-54-48
         </a>
-        <a href="#" class="cabinet">Личный кабинет </a>
+        <a href="#" class="header__cabinet">
+          Личный кабинет
+        </a>
       </div>
-      <div class="header_bottom-block flex">
-        <nav class="header-nav">
-          <ul class="header-list list-resel flex">
-            <li class="header-list-item">
-              <a href="#about us" class="header-link">
+      <div class="header__bottom">
+        <nav class="header__nav" aria-label="Основная навигация">
+          <ul class="header__list list-reset">
+            <li class="header__list-item">
+              <a href="#about-us" class="header__link">
                 О&nbsp;нас
               </a>
             </li>
-            <li class="header-list-item">
-              <a href="#services" class="header-link">
+            <li class="header__list-item">
+              <a href="#services" class="header__link">
                 Услуги
               </a>
             </li>
-            <li class="header-list-item">
-              <a href="#advantages" class="header-link">
+            <li class="header__list-item">
+              <a href="#advantages" class="header__link">
                 Преимущества
               </a>
             </li>
-            <li class="header-list-item">
-              <a href="#placement" class="header-link">
+            <li class="header__list-item">
+              <a href="#placement" class="header__link">
                 Размещение
               </a>
             </li>
-            <li class="header-list-item">
-              <a href="#" class="header-link">
+            <li class="header__list-item">
+              <a href="#blog" class="header__link">
                 Блог
               </a>
             </li>
-            <li class="header-list-item">
-              <a href="#" class="header-link">
+            <li class="header__list-item">
+              <a href="#contacts" class="header__link">
                 Контакты
               </a>
             </li>
           </ul>
         </nav>
-        <div class="header-buttons">
-          <button class="btn headet-btn">Хочу тур</button>
-          <button class="btn headet-btn">Обратный звонок</button>
+        <div class="header__buttons">
+          <button type="button" class="btn header__btn">Хочу тур</button>
+          <button type="button" class="btn header__btn">Обратный звонок</button>
         </div>
       </div>
     </div>
   </header>
+
   <main class="main">
-    <section class="offer ofset" id="offer">
+    <section id="offer" class="section offer">
       <div class="container">
-        <h2 class="title-h2 offer-h2">Спецпредложения</h2>
-        <div class="offer-wrap flex">
-          <div class="offer-left">
-            <article class="offer-card">
-              <h3 class="offer-h3">Мальдивские острова</h3>
-              <span class="offer-price">от 55 000 р</span>
-              <a class="offer-more" src="#" alt="">Подробнее</a>
+        <h2 class="section__title">Спецпредложения</h2>
+        <div class="offer__wrap">
+          <div class="offer__column">
+            <article class="offer__card offer__card--sea">
+              <h3 class="offer__card-title">Мальдивские острова</h3>
+              <p class="offer__card-price">от 55 000 ₽</p>
+              <a href="#" class="offer__card-link">Подробнее</a>
             </article>
-            <article class="offer-card">
-              <h3 class="offer-h3">Горящий тур на остров Крит</h3>
-              <span class="offer-price">от 30 000 р</span>
-              <a class="offer-more" src="#" alt="">Подробнее</a>
+            <article class="offer__card offer__card--crete">
+              <h3 class="offer__card-title">Горящий тур на остров Крит</h3>
+              <p class="offer__card-price">от 30 000 ₽</p>
+              <a href="#" class="offer__card-link">Подробнее</a>
             </article>
           </div>
-          <article class="offer-card offer-right">
-            <h3 class="offer-h3">Номера категории люкс</h3>
-            <span class="offer-price">от 5 000 р</span>
-            <a class="offer-more" src="#" alt="">Подробнее</a>
+          <article class="offer__card offer__card--lux">
+            <h3 class="offer__card-title">Номера категории люкс</h3>
+            <p class="offer__card-price">от 5 000 ₽</p>
+            <a href="#" class="offer__card-link">Подробнее</a>
           </article>
         </div>
       </div>
     </section>
-    <section id="about-us" class="about-us ofset">
+
+    <section id="about-us" class="section about-us">
       <div class="container">
-        <h2 class="h2-title about-title">О нас</h2>
-        <p class="about-content flex">
+        <h2 class="section__title">О нас</h2>
+        <p class="about-us__text">
           Идейные соображения высшего порядка, а&nbsp;также сложившаяся структура организации
           влечёт за&nbsp;собой процесс внедрения и&nbsp;модернизации системы обучения кадров,
           соответствует насущным потребностям. Идейные соображения высшего порядка, а&nbsp;также
@@ -103,322 +108,359 @@
         </p>
       </div>
     </section>
-    <section id="services" class="services ofset">
+
+    <section id="services" class="section services">
       <div class="container">
-        <h2 h2-title services-title>Услуги</h2>
-          <ul class="services-list list-resel flex">
-          <li class="services-item">
-            <div class="services-card-img">
-            </div>
-            <div class="blog-previem-txt">
-              <h3 class="btn services-card-btn btn-more">
-                <a href="#" class="vector">
-                  Эксклюзивное обслуживание
-                </a>
-              </h3>
-              <p class="services-p">
-                Равным образом постоянный количественный рост и&nbsp;сфера нашей активности
-              </p>
+        <h2 class="section__title">Услуги</h2>
+        <ul class="services__list list-reset">
+          <li class="services__item">
+            <article class="services__card">
+              <img class="services__card-img" src="img/services-1.jpg" width="573" height="165"
+                alt="Бокалы шампанского на фоне моря">
+              <div class="services__card-body">
+                <h3 class="services__card-title">
+                  <a href="#" class="services__card-link">
+                    Эксклюзивное обслуживание
+                  </a>
+                </h3>
+                <p class="services__card-text">
+                  Равным образом постоянный количественный рост и&nbsp;сфера нашей активности
+                </p>
+              </div>
+            </article>
+          </li>
+          <li class="services__item">
+            <article class="services__card">
+              <img class="services__card-img" src="img/services-2.jpg" width="573" height="165"
+                alt="Оформление банкетного зала">
+              <div class="services__card-body">
+                <h3 class="services__card-title">
+                  <a href="#" class="services__card-link">
+                    Аренда банкетных залов
+                  </a>
+                </h3>
+                <p class="services__card-text">
+                  Значимость этих проблем настолько очевидна, что дальнейшее развитие различных форм
+                </p>
+              </div>
+            </article>
+          </li>
+          <li class="services__item">
+            <article class="services__card">
+              <img class="services__card-img" src="img/services-3.jpg" width="573" height="165"
+                alt="Бассейн отеля">
+              <div class="services__card-body">
+                <h3 class="services__card-title">
+                  <a href="#" class="services__card-link">
+                    Сауны, бассейны, бани, фитнес-залы
+                  </a>
+                </h3>
+                <p class="services__card-text">
+                  Не&nbsp;следует, однако забывать, что начало повседневной работы по&nbsp;
+                  формированию позиции
+                </p>
+              </div>
+            </article>
+          </li>
+          <li class="services__item">
+            <article class="services__card">
+              <img class="services__card-img" src="img/services-4.jpg" width="573" height="165"
+                alt="Автомобильная стоянка отеля">
+              <div class="services__card-body">
+                <h3 class="services__card-title">
+                  <a href="#" class="services__card-link">
+                    Охраняемые автомобильные стоянки
+                  </a>
+                </h3>
+                <p class="services__card-text">
+                  Не&nbsp;следует, однако забывать, что начало повседневной работы по&nbsp;
+                  формированию позиции
+                </p>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="advantages" class="section advantages">
+      <div class="container">
+        <h2 class="section__title">Преимущества</h2>
+        <ul class="advantages__list list-reset">
+          <li class="advantages__item">
+            <div class="advantages__card">
+              <img class="advantages__icon" src="img/advantages-1.svg" width="64" height="66" alt="">
+              <p class="advantages__text">Идейные соображения высшего порядка,
+                а&nbsp;также постоянный количественный рост</p>
             </div>
           </li>
-          <li class="services-item">
-            <div class="services-card-img">
-            </div>
-            <div class="tblog-previem-txt">
-              <h3 class="btn services-card-btn btn-more">
-                <a href="#" class="vector">
-                  Аренда банкетных залов
-                </a>
-              </h3>
-              <p class="services-p">
-                Значимость этих проблем настолько очевидна, что дальнейшее развитие
-                различных форм
-              </p>
+          <li class="advantages__item">
+            <div class="advantages__card">
+              <img class="advantages__icon" src="img/advantages-2.svg" width="67" height="66" alt="">
+              <p class="advantages__text">Значимость этих проблем настолько очевидна,
+                что вопрос остаётся открытым</p>
             </div>
           </li>
-          <li class="services-item">
-            <div class="services-card-img">
-            </div>
-            <div class="blog-previem-txt">
-              <h3 class="btn services-card-btn btn-more">
-                <a href="#" class="vector">
-                  Сауны, бассейны, бани, фитнес-залы
-                </a>
-              </h3>
-              <p class="services-p">
-                Не&nbsp;следует, однако забывать, что начало повседневной работы по&nbsp;
-                формированию позиции
-              </p>
+          <li class="advantages__item">
+            <div class="advantages__card">
+              <img class="advantages__icon" src="img/advantages-3.svg" width="64" height="66" alt="">
+              <p class="advantages__text">Таким образом реализация плановых заданий играет
+                важную роль для понимания</p>
             </div>
           </li>
-          <li class="services-item">
-            <div class="services-card-img">
+          <li class="advantages__item">
+            <div class="advantages__card">
+              <img class="advantages__icon" src="img/advantages-4.svg" width="66" height="66" alt="">
+              <p class="advantages__text">Повседневная практика показывает, что сложившаяся
+                структура организации</p>
             </div>
-            <div class="blog-previem-txt">
-              <h3 class="btn services-card-btn btn-more">
-                <a href="#" class="vector">
-                  Охраняемые автомобильные стоянки
-                </a>
-              </h3>
-              <p class="services-p">
-                Не&nbsp;следует, однако забывать, что начало повседневной работы по&nbsp;
-                формированию позиции
-              </p>
+          </li>
+          <li class="advantages__item">
+            <div class="advantages__card">
+              <img class="advantages__icon" src="img/advantages-5.svg" width="66" height="66" alt="">
+              <p class="advantages__text">Равным образом рамки и&nbsp;место обучения кадров
+                способствует подготовки сотрудника</p>
+            </div>
+          </li>
+          <li class="advantages__item">
+            <div class="advantages__card">
+              <img class="advantages__icon" src="img/advantages-6.svg" width="64" height="66" alt="">
+              <p class="advantages__text">Консультация с&nbsp;активом влечёт за&nbsp;собой
+                процесс внедрения услуг нашего сервиса</p>
+            </div>
+          </li>
+          <li class="advantages__item">
+            <div class="advantages__card">
+              <img class="advantages__icon" src="img/advantages-7.svg" width="67" height="66" alt="">
+              <p class="advantages__text">Повседневная практика показывает, что дальнейшее
+                развитие различных форм</p>
+            </div>
+          </li>
+          <li class="advantages__item">
+            <div class="advantages__card">
+              <img class="advantages__icon" src="img/advantages-1.svg" width="64" height="66" alt="">
+              <p class="advantages__text">Значимость этого настолько очевидна, что консультация
+                наших экспертов помогает</p>
             </div>
           </li>
         </ul>
       </div>
     </section>
 
-    <section id="advantages" class="advantages ofset">
+    <section id="placement" class="section placement">
       <div class="container">
-        <h2 class="h2-title advantags-title">Преимущества</h2>
-        <ul class="advantages-list list-resel flex">
-          <li class="advantages-item">
-            <div class="advantages-card-img"></div>
-            <p class="advantages-text block-tet">Идейные соображения высшего порядка,
-              а&nbsp;также постоянный количественный рост</p>
-          </li>
-          <li class="advantages-item">
-            <div class="advantages-card-img"></div>
-            <p class="advantages-text block-tet">Значимость этих проблем настолько очевидна,
-              что вопрос остаётся открытым</p>
-          </li>
-          <li class="advantages-item">
-            <div class="advantages-card-img"></div>
-            <p class="advantages-text block-tet">Таким образом реализация плановых заданий играет
-              важную роль для понимания</p>
-          </li>
-          <li class="advantages-item">
-            <div class="advantages-card-img"></div>
-            <p class="advantages-text block-tet">Повседневная практика показывает, что сложившаяся
-              структура организации</p>
-          </li>
-          <li class="advantages-item">
-            <div class="advantages-card-img"></div>
-            <p class="advantages-text block-tet">Равным образом рамки и&nbsp;место обучения кадров
-              способствует подготовки сотрудника</p>
-          </li>
-          <li class="advantages-item">
-            <div class="advantages-card-img"></div>
-            <p class="advantages-text block-tet">Консультация с&nbsp;активом влечёт за&nbsp;собой
-              процесс внедрения услуг нашего сервиса</p>
-          </li>
-          <li class="advantages-item">
-            <div class="advantages-card-img"></div>
-            <p class="advantages-text block-tet">Повседневная практика показывает, что дальнейшее
-              развитие различных </p>
-          </li>
-          <li class="advantages-item">
-            <div class="advantages-card-img"></div>
-            <p class="advantages-text block-tet">Значимость этого настолько очевидна, что консультация
-              наших экспертов помогает</p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="placement" class="placement ofset">
-      <div class="container">
-        <h2 class="h2-title placement-title">Размещение</h2>
-        <ul class="placement-list list-resel flex">
-          <li class="placement-item">
-            <article class="placement-card cards">
-              <img class="placement-card-img" src="#" alt="Изображение отел">
-              <div class="placement-price-wrapper">
-                <span class="placement-card-price">
-                  OT&nbsp;<b>4&nbsp;698</b>&nbsp;/ ночь </span>
-                <div class="rating">
-                  <img class="star-vector" src="img/star.svg" alt="Рейтинг отел">
-                  <img class="star-vector" src="img/star.svg" alt="">
-                  <img class="star-vector" src="img/star.svg" alt="">
-                  <img class="star-vector" src="img/star.svg" alt="">
-                  <img class="star-vector" src="img/star-1.svg" alt="">
+        <h2 class="section__title">Размещение</h2>
+        <ul class="placement__list list-reset">
+          <li class="placement__item">
+            <article class="placement__card">
+              <div class="placement__card-img" role="img" aria-label="Отель Lagoona española"></div>
+              <div class="placement__card-body">
+                <div class="placement__meta">
+                  <p class="placement__price">от&nbsp;<b>4&nbsp;698</b>&nbsp;/ ночь</p>
+                  <div class="placement__rating" role="img" aria-label="Рейтинг 4 из 5">
+                    <img class="placement__star" src="img/star.svg" width="14" height="14" alt="">
+                    <img class="placement__star" src="img/star.svg" width="14" height="14" alt="">
+                    <img class="placement__star" src="img/star.svg" width="14" height="14" alt="">
+                    <img class="placement__star" src="img/star.svg" width="14" height="14" alt="">
+                    <img class="placement__star" src="img/star-1.svg" width="14" height="14" alt="">
+                  </div>
                 </div>
+                <h3 class="placement__card-title">
+                  Lagoona espa&ntilde;ola
+                </h3>
+                <p class="placement__card-country">
+                  Барселона, Испания
+                </p>
+                <button type="button" class="btn placement__card-btn">
+                  Номера
+                </button>
               </div>
-              <h3 class="placement-card-title">
-                Lagoona espa&ntilde;ola </h3>
-              <span class="placement-card-country">
-                Барселона, Испания
-              </span>
-              <button class="btn placement-card-btn">
-                Номера
-              </button>
             </article>
           </li>
-          <li class="placement-item">
-            <article class="placement-card cards">
-              <img class="placement-card-img" src="#" alt="Изображение отел">
-              <div class="placement-price-wrapper">
-                <span class="placement-card-price">
-                  OT&nbsp;<b>5&nbsp;148</b>&nbsp;/ ночь </span>
-                <div class="rating">
-                  <img class="star-vector" src="img/star.svg" alt="Рейтинг отел">
-                  <img class="star-vector" src="img/star.svg" alt="">
-                  <img class="star-vector" src="img/star.svg" alt="">
-                  <img class="star-vector" src="img/star.svg" alt="">
-                  <img class="star-vector" src="img/star-1.svg" alt="">
+          <li class="placement__item">
+            <article class="placement__card">
+              <div class="placement__card-img" role="img" aria-label="Отель Lagoona son t&iacute;picas"></div>
+              <div class="placement__card-body">
+                <div class="placement__meta">
+                  <p class="placement__price">от&nbsp;<b>5&nbsp;148</b>&nbsp;/ ночь</p>
+                  <div class="placement__rating" role="img" aria-label="Рейтинг 4 из 5">
+                    <img class="placement__star" src="img/star.svg" width="14" height="14" alt="">
+                    <img class="placement__star" src="img/star.svg" width="14" height="14" alt="">
+                    <img class="placement__star" src="img/star.svg" width="14" height="14" alt="">
+                    <img class="placement__star" src="img/star.svg" width="14" height="14" alt="">
+                    <img class="placement__star" src="img/star-1.svg" width="14" height="14" alt="">
+                  </div>
                 </div>
+                <h3 class="placement__card-title">
+                  Lagoona son t&iacute;picas
+                </h3>
+                <p class="placement__card-country">
+                  Барселона, Испания
+                </p>
+                <button type="button" class="btn placement__card-btn">
+                  Номера
+                </button>
               </div>
-              <h3 class="placement-card-title">
-                Lagoona son t&iacute;picas </h3>
-              <span class="placement-card-country">
-                Барселона, Испания
-              </span>
-              <button class="btn placement-card-btn">
-                Номера
-              </button>
             </article>
           </li>
-          <li class="placement-item">
-            <article class="placement-card cards">
-              <img class="placement-card-img" src="#" alt="Изображение отел">
-              <div class="placement-price-wrapper">
-                <span class="placement-card-price">
-                  OT&nbsp;<b>6&nbsp;254</b>&nbsp;/ ночь </span>
-                <div class="rating">
-                  <img class="star-vector" src="img/star.svg" alt="Рейтинг отел">
-                  <img class="star-vector" src="img/star.svg" alt="">
-                  <img class="star-vector" src="img/star.svg" alt="">
-                  <img class="star-vector" src="img/star.svg" alt="">
-                  <img class="star-vector" src="img/star-1.svg" alt="">
+          <li class="placement__item">
+            <article class="placement__card">
+              <div class="placement__card-img" role="img" aria-label="Отель Lagoona de la guerra"></div>
+              <div class="placement__card-body">
+                <div class="placement__meta">
+                  <p class="placement__price">от&nbsp;<b>6&nbsp;254</b>&nbsp;/ ночь</p>
+                  <div class="placement__rating" role="img" aria-label="Рейтинг 4 из 5">
+                    <img class="placement__star" src="img/star.svg" width="14" height="14" alt="">
+                    <img class="placement__star" src="img/star.svg" width="14" height="14" alt="">
+                    <img class="placement__star" src="img/star.svg" width="14" height="14" alt="">
+                    <img class="placement__star" src="img/star.svg" width="14" height="14" alt="">
+                    <img class="placement__star" src="img/star-1.svg" width="14" height="14" alt="">
+                  </div>
                 </div>
+                <h3 class="placement__card-title">
+                  Lagoona de&nbsp;la&nbsp;guerra
+                </h3>
+                <p class="placement__card-country">
+                  Барселона, Испания
+                </p>
+                <button type="button" class="btn placement__card-btn">
+                  Номера
+                </button>
               </div>
-              <h3 class="placement-card-title">
-                Lagoona de&nbsp;la&nbsp;guerra </h3>
-              <span class="placement-card-country">
-                Барселона, Испания
-              </span>
-              <button class="btn placement-card-btn">
-                Номера
-              </button>
             </article>
           </li>
-          <li class="placement-item">
-            <article class="placement-card cards">
-              <img class="placement-card-img" src="#" alt="Изображение отел">
-              <div class="placement-price-wrapper">
-                <span class="placement-card-price">
-                  OT&nbsp;<b>6&nbsp;320</b>&nbsp;/ ночь </span>
-                <div class="rating">
-                  <img class="star-vector" src="img/star.svg" alt="Рейтинг отел">
-                  <img class="star-vector" src="img/star.svg" alt="">
-                  <img class="star-vector" src="img/star.svg" alt="">
-                  <img class="star-vector" src="img/star.svg" alt="">
-                  <img class="star-vector" src="img/star-1.svg" alt="">
+          <li class="placement__item">
+            <article class="placement__card">
+              <div class="placement__card-img" role="img" aria-label="Отель Lagoona mentira piadosa"></div>
+              <div class="placement__card-body">
+                <div class="placement__meta">
+                  <p class="placement__price">от&nbsp;<b>6&nbsp;320</b>&nbsp;/ ночь</p>
+                  <div class="placement__rating" role="img" aria-label="Рейтинг 4 из 5">
+                    <img class="placement__star" src="img/star.svg" width="14" height="14" alt="">
+                    <img class="placement__star" src="img/star.svg" width="14" height="14" alt="">
+                    <img class="placement__star" src="img/star.svg" width="14" height="14" alt="">
+                    <img class="placement__star" src="img/star.svg" width="14" height="14" alt="">
+                    <img class="placement__star" src="img/star-1.svg" width="14" height="14" alt="">
+                  </div>
                 </div>
+                <h3 class="placement__card-title">
+                  Lagoona mentira piadosa
+                </h3>
+                <p class="placement__card-country">
+                  Барселона, Испания
+                </p>
+                <button type="button" class="btn placement__card-btn">
+                  Номера
+                </button>
               </div>
-              <h3 class="placement-card-title">
-                Lagoona mentira piadosa </h3>
-              <span class="placement-card-country">
-                Барселона, Испания
-              </span>
-              <button class="btn placement-card-btn">
-                Номера
-              </button>
             </article>
           </li>
-          <li class="placement-item">
-            <article class="placement-card cards">
-              <img class="placement-card-img" src="#" alt="Изображение отел">
-              <div class="placement-price-wrapper">
-                <span class="placement-card-price">
-                  OT&nbsp;<b>6&nbsp;457</b>&nbsp;/ ночь </span>
-                <div class="rating">
-                  <img class="star-vector" src="img/star.svg" alt="Рейтинг отел">
-                  <img class="star-vector" src="img/star.svg" alt="">
-                  <img class="star-vector" src="img/star.svg" alt="">
-                  <img class="star-vector" src="img/star.svg" alt="">
-                  <img class="star-vector" src="img/star-1.svg" alt="">
+          <li class="placement__item">
+            <article class="placement__card">
+              <div class="placement__card-img" role="img" aria-label="Отель Lagoona empujar la creatividad"></div>
+              <div class="placement__card-body">
+                <div class="placement__meta">
+                  <p class="placement__price">от&nbsp;<b>6&nbsp;457</b>&nbsp;/ ночь</p>
+                  <div class="placement__rating" role="img" aria-label="Рейтинг 4 из 5">
+                    <img class="placement__star" src="img/star.svg" width="14" height="14" alt="">
+                    <img class="placement__star" src="img/star.svg" width="14" height="14" alt="">
+                    <img class="placement__star" src="img/star.svg" width="14" height="14" alt="">
+                    <img class="placement__star" src="img/star.svg" width="14" height="14" alt="">
+                    <img class="placement__star" src="img/star-1.svg" width="14" height="14" alt="">
+                  </div>
                 </div>
+                <h3 class="placement__card-title">
+                  Lagoona empujar la&nbsp;creatividad
+                </h3>
+                <p class="placement__card-country">
+                  Барселона, Испания
+                </p>
+                <button type="button" class="btn placement__card-btn">
+                  Номера
+                </button>
               </div>
-              <h3 class="placement-card-title">
-                Lagoona empujar la&nbsp;creatividad </h3>
-              <span class="placement-card-country">
-                Барселона, Испания
-              </span>
-              <button class="btn placement-card-btn">
-                Номера
-              </button>
             </article>
           </li>
-
-          <li class="placement-item">
-            <article class="placement-card cards">
-              <img class="placement-card-img" src="#" alt="Изображение отел">
-              <div class="placement-price-wrapper">
-                <span class="placement-card-price">
-                  OT&nbsp;<b>6&nbsp;320</b>&nbsp;/ ночь </span>
-                <div class="rating">
-                  <img class="star-vector" src="img/star.svg" alt="Рейтинг отел">
-                  <img class="star-vector" src="img/star.svg" alt="">
-                  <img class="star-vector" src="img/star.svg" alt="">
-                  <img class="star-vector" src="img/star.svg" alt="">
-                  <img class="star-vector" src="img/star-1.svg" alt="">
+          <li class="placement__item">
+            <article class="placement__card">
+              <div class="placement__card-img" role="img" aria-label="Отель Lagoona el retorno"></div>
+              <div class="placement__card-body">
+                <div class="placement__meta">
+                  <p class="placement__price">от&nbsp;<b>6&nbsp;320</b>&nbsp;/ ночь</p>
+                  <div class="placement__rating" role="img" aria-label="Рейтинг 4 из 5">
+                    <img class="placement__star" src="img/star.svg" width="14" height="14" alt="">
+                    <img class="placement__star" src="img/star.svg" width="14" height="14" alt="">
+                    <img class="placement__star" src="img/star.svg" width="14" height="14" alt="">
+                    <img class="placement__star" src="img/star.svg" width="14" height="14" alt="">
+                    <img class="placement__star" src="img/star-1.svg" width="14" height="14" alt="">
+                  </div>
                 </div>
+                <h3 class="placement__card-title">
+                  Lagoona el&nbsp;retorno
+                </h3>
+                <p class="placement__card-country">
+                  Барселона, Испания
+                </p>
+                <button type="button" class="btn placement__card-btn">
+                  Номера
+                </button>
               </div>
-              <h3 class="placement-card-title">
-                Lagoona el&nbsp;retorno </h3>
-              <span class="placement-card-country">
-                Барселона, Испания
-              </span>
-              <button class="btn placement-card-btn">
-                Номера
-              </button>
             </article>
           </li>
-
-          <li class="placement-item">
-            <article class="placement-card cards">
-              <img class="placement-card-img" src="#" alt="Изображение отел">
-              <div class="placement-price-wrapper">
-                <span class="placement-card-price">
-                  OT&nbsp;<b>6&nbsp;505</b>&nbsp;/ ночь </span>
-                <div class="rating">
-                  <img class="star-vector" src="img/star.svg" alt="Рейтинг отел">
-                  <img class="star-vector" src="img/star.svg" alt="">
-                  <img class="star-vector" src="img/star.svg" alt="">
-                  <img class="star-vector" src="img/star.svg" alt="">
-                  <img class="star-vector" src="img/star-1.svg" alt="">
+          <li class="placement__item">
+            <article class="placement__card">
+              <div class="placement__card-img" role="img" aria-label="Отель Lagoona mentira piadosa"></div>
+              <div class="placement__card-body">
+                <div class="placement__meta">
+                  <p class="placement__price">от&nbsp;<b>6&nbsp;505</b>&nbsp;/ ночь</p>
+                  <div class="placement__rating" role="img" aria-label="Рейтинг 4 из 5">
+                    <img class="placement__star" src="img/star.svg" width="14" height="14" alt="">
+                    <img class="placement__star" src="img/star.svg" width="14" height="14" alt="">
+                    <img class="placement__star" src="img/star.svg" width="14" height="14" alt="">
+                    <img class="placement__star" src="img/star.svg" width="14" height="14" alt="">
+                    <img class="placement__star" src="img/star-1.svg" width="14" height="14" alt="">
+                  </div>
                 </div>
+                <h3 class="placement__card-title">
+                  Lagoona mentira piadosa
+                </h3>
+                <p class="placement__card-country">
+                  Барселона, Испания
+                </p>
+                <button type="button" class="btn placement__card-btn">
+                  Номера
+                </button>
               </div>
-              <h3 class="placement-card-title">
-                Lagoona mentira piadosa </h3>
-              <span class="placement-card-country">
-                Барселона, Испания
-              </span>
-              <button class="btn placement-card-btn">
-                Номера
-              </button>
             </article>
           </li>
-
-          <li class="placement-item">
-            <article class="placement-card cards">
-              <img class="placement-card-img" src="#" alt="Изображение отел">
-              <div class="placement-price-wrapper">
-                <span class="placement-card-price">
-                  OT&nbsp;<b>6&nbsp;824</b>&nbsp;/ ночь </span>
-                <div class="rating">
-                  <img class="star-vector" src="img/star.svg" alt="Рейтинг отел">
-                  <img class="star-vector" src="img/star.svg" alt="">
-                  <img class="star-vector" src="img/star.svg" alt="">
-                  <img class="star-vector" src="img/star.svg" alt="">
-                  <img class="star-vector" src="img/star-1.svg" alt="">
+          <li class="placement__item">
+            <article class="placement__card">
+              <div class="placement__card-img" role="img" aria-label="Отель Lagoona suerte siguió siempre"></div>
+              <div class="placement__card-body">
+                <div class="placement__meta">
+                  <p class="placement__price">от&nbsp;<b>6&nbsp;824</b>&nbsp;/ ночь</p>
+                  <div class="placement__rating" role="img" aria-label="Рейтинг 4 из 5">
+                    <img class="placement__star" src="img/star.svg" width="14" height="14" alt="">
+                    <img class="placement__star" src="img/star.svg" width="14" height="14" alt="">
+                    <img class="placement__star" src="img/star.svg" width="14" height="14" alt="">
+                    <img class="placement__star" src="img/star.svg" width="14" height="14" alt="">
+                    <img class="placement__star" src="img/star-1.svg" width="14" height="14" alt="">
+                  </div>
                 </div>
+                <h3 class="placement__card-title">
+                  Lagoona suerte sigui&oacute; siempre
+                </h3>
+                <p class="placement__card-country">
+                  Барселона, Испания
+                </p>
+                <button type="button" class="btn placement__card-btn">
+                  Номера
+                </button>
               </div>
-              <h3 class="placement-card-title">
-                Lagoona suerte sigui&oacute; siempregit </h3>
-              <span class="placement-card-country">
-                Барселона, Испания
-              </span>
-              <button class="btn placement-card-btn">
-                Номера
-              </button>
             </article>
           </li>
-          <li class="placement-item placement-flex">
-            <a href="#" class="placement-card text-more">
+          <li class="placement__item placement__item--more">
+            <a href="#" class="placement__more">
               Посмотреть все варианты
             </a>
           </li>
@@ -426,17 +468,15 @@
       </div>
     </section>
 
-    <section id="blog" class="blog">
+    <!-- Раздел в разработке -->
+    <section id="blog" class="section blog"></section>
 
-    </section>
-
-    <section id="contacts" class="contacts">
-
-    </section>
+    <!-- Раздел в разработке -->
+    <section id="contacts" class="section contacts"></section>
   </main>
-  <footer class="footer">
 
-  </footer>
+  <!-- Раздел в разработке -->
+  <footer class="footer"></footer>
 </body>
 
 </html>
